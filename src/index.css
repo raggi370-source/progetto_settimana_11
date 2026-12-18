@@ -1,0 +1,29 @@
+:root {
+  --bg: #000;
+  --panel: #121212;
+  --panel-hover: #1f1f1f;
+  --text: #fff;
+  --text-muted: #b3b3b3;
+  --green: #1db954;
+  --sidebar-w: 300px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Circular", "Helvetica Neue", Arial, sans-serif;
+}
+
+a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--text);
+}

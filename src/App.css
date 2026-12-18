@@ -1,0 +1,60 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px;
+  min-height: 100vh;
+}
+
+.sidebar {
+  display: none;
+}
+
+.mobile-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--panel);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-weight: 700;
+}
+
+.app-main {
+  flex: 1;
+  background: var(--panel);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.mobile-bar a.active,
+.sidebar a.active {
+  color: var(--text);
+}
+
+
+@media (min-width: 936px) {
+  .app-shell {
+    display: grid;
+    grid-template-columns: var(--sidebar-w) 1fr;
+  }
+
+  .sidebar {
+    display: block;
+    background: var(--panel);
+    border-radius: 8px;
+    padding: 16px;
+  }
+
+  .sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+    font-weight: 700;
+  }
+
+  .mobile-bar {
+    display: none;
+  }
+}
