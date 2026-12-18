@@ -40,7 +40,7 @@ tramite il proxy Strive School.
   durante il caricamento
 
 
-  <img src="./src/img/mobile.png" alt="Vista desktop" width="500">
+  <img src="./src/img/mobile.png" alt="Vista desktop" width="600">
 
 # PAGINE (src/pages)
 - Home: tre sezioni (Rock, Hip-hop, Indie), ciascuna con un artista scelto
