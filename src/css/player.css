@@ -40,13 +40,16 @@
   min-width: 0;
 }
 
-.player-info strong, .player-info span {
+.player-info strong,
+.player-info span {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
-.player-info span, .player-volume, .player-progress {
+.player-info span,
+.player-volume,
+.player-progress {
   color: var(--text-muted);
   font-size: 0.78rem;
 }
@@ -78,7 +81,8 @@
   cursor: pointer;
 }
 
-.player-controls button:hover, .player-controls button.on {
+.player-controls button:hover,
+.player-controls button.on {
   color: var(--green);
 }
 
@@ -90,13 +94,15 @@
   font-size: 0.9rem;
 }
 
-.player-progress, .player-volume {
+.player-progress,
+.player-volume {
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
-.player-progress input, .player-volume input {
+.player-progress input,
+.player-volume input {
   min-width: 0;
   height: 4px;
   accent-color: var(--green);

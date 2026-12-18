@@ -17,7 +17,8 @@
   transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
 }
 
-.song-card:hover, .song-card:focus-within {
+.song-card:hover,
+.song-card:focus-within {
   transform: translateY(-3px);
   background: var(--panel-hover);
   box-shadow: var(--shadow);
@@ -61,7 +62,8 @@
   transition: opacity 180ms ease, transform 180ms ease;
 }
 
-.song-card:hover .play-cover::after, .song-card:focus-within .play-cover::after {
+.song-card:hover .play-cover::after,
+.song-card:focus-within .play-cover::after {
   opacity: 1;
   transform: translateY(0);
 }
@@ -70,7 +72,8 @@
   display: none;
 }
 
-.song-title, .song-meta {
+.song-title,
+.song-meta {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -106,7 +109,8 @@
   cursor: pointer;
 }
 
-.like-btn:hover, .like-btn.liked {
+.like-btn:hover,
+.like-btn.liked {
   border-color: var(--border);
   background: var(--field);
   color: var(--green);
