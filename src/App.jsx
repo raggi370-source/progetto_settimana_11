@@ -1,7 +1,8 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom"
 import "./App.css"
 import Layout from "./Layout";
-
+import Artist from "./pages/Artist";
+import Album from "./pages/Album";
 import Home from "./pages/Home"
 import SearchResults from "./pages/SearchResults"
 import Favorites from "./pages/Favorites"
@@ -15,6 +16,8 @@ const App = () => {
           <Route path="/" element={<Home />} />
           <Route path="/search" element={<SearchResults />} />
           <Route path="/preferiti" element={<Favorites />} />
+          <Route path="/artista/:nome" element={<Artist />} />
+          <Route path="/album/:id" element={<Album />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
