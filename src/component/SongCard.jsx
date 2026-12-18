@@ -2,7 +2,7 @@ import { Link } from "react-router-dom"
 import { useDispatch, useSelector } from "react-redux"
 import { toggleLike } from "../redux/likedSlice"
 import { playQueue } from "../redux/playerSlice"
-
+/*come e fatta la singola card */ 
 const SongCard = ({ song, queue, index }) => {
     const dispatch = useDispatch()
     const isLiked = useSelector((state) =>

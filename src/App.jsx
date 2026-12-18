@@ -1,5 +1,5 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom"
-import "./App.css"
+
 import Layout from "./Layout";
 import Artist from "./pages/Artist";
 import Album from "./pages/Album";

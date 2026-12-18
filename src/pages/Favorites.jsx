@@ -1,6 +1,9 @@
 import { useDispatch, useSelector } from "react-redux"
 import { clearLiked } from "../redux/likedSlice"
 import SongCard from "../component/SongCard"
+import { playQueue } from "../redux/playerSlice"
+
+
 
 const Favorites = () => {
     const dispatch = useDispatch()
@@ -21,6 +24,12 @@ const Favorites = () => {
                     <p>
                         {songs.length} brani · {minutes} min {seconds} s
                     </p>
+                    <button
+                        className="clear-btn"
+                        onClick={() => dispatch(playQueue({ queue: songs, index: 0 }))}
+                    >
+                        ▶ Riproduci tutti
+                    </button>
                     <button className="clear-btn" onClick={() => dispatch(clearLiked())}>
                         Svuota
                     </button>

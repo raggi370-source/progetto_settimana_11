@@ -33,6 +33,7 @@ const SearchForm = () => {
         value={query}
         onChange={(e) => setQuery(e.target.value)}
       />
+      <button type="submit">GO</button>
     </form>
   )
 }

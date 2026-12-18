@@ -1,0 +1,101 @@
+:root {
+  color-scheme: dark;
+  --bg: #101218;
+  --panel: #1a1d27;
+  --panel-hover: #232735;
+  --text: #f5f6fa;
+  --text-muted: #a7aec0;
+  --green: #45dfa2;
+  --green-strong: #27c88b;
+  --bar: #151821;
+  --field: #252a38;
+  --border: #303646;
+  --grad: radial-gradient(ellipse at 82% 0%, #30304a 0%, transparent 42%),
+    linear-gradient(155deg, #1a2230 0%, #141721 48%, #101218 100%);
+  --sidebar-w: 260px;
+  --player-h: 100px;
+  --radius: 16px;
+  --shadow: 0 12px 32px rgb(0 0 0 / 22%);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f2f4f8;
+  --panel: #ffffff;
+  --panel-hover: #f6f7fb;
+  --text: #1c2331;
+  --text-muted: #586379;
+  --green: #087c55;
+  --green-strong: #076a49;
+  --bar: #ffffff;
+  --field: #e9edf4;
+  --border: #d7dce7;
+  --grad: radial-gradient(ellipse at 82% 0%, #e1dcf5 0%, transparent 42%),
+    linear-gradient(155deg, #e1edf0 0%, #f2f4f8 55%, #f8f9fc 100%);
+  --shadow: 0 12px 32px rgb(32 44 66 / 10%);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 280px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input {
+  font: inherit;
+}
+
+a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--text);
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h1, h2, h3 {
+  color: var(--text);
+  line-height: 1.18;
+  letter-spacing: -0.035em;
+}
+
+h1 {
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+}
+
+::selection {
+  color: #101a15;
+  background: #45dfa2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,157 @@
+.song-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(150px, 100%), 1fr));
+  gap: clamp(12px, 1.5vw, 22px);
+  margin-top: 20px;
+}
+
+.song-card {
+  position: relative;
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--panel);
+  box-shadow: 0 4px 14px rgb(0 0 0 / 7%);
+  transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+}
+
+.song-card:hover, .song-card:focus-within {
+  transform: translateY(-3px);
+  background: var(--panel-hover);
+  box-shadow: var(--shadow);
+}
+
+.play-cover {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 11px;
+  background: var(--field);
+  cursor: pointer;
+}
+
+.song-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.play-cover::after {
+  content: "▶";
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding-left: 2px;
+  border-radius: 50%;
+  background: var(--green);
+  color: #10251c;
+  box-shadow: 0 5px 16px rgb(0 0 0 / 25%);
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.song-card:hover .play-cover::after, .song-card:focus-within .play-cover::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.play-icon {
+  display: none;
+}
+
+.song-title, .song-meta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.song-title {
+  margin: 12px 0 3px;
+  color: var(--text);
+  font-weight: 750;
+}
+
+.song-meta {
+  margin: 2px 0;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.song-meta a:hover {
+  text-decoration: underline;
+}
+
+.like-btn {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-top: 8px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 1.35rem;
+  cursor: pointer;
+}
+
+.like-btn:hover, .like-btn.liked {
+  border-color: var(--border);
+  background: var(--field);
+  color: var(--green);
+}
+
+.home-section {
+  margin-top: 36px;
+}
+
+.home-section h2 {
+  margin-bottom: 0;
+}
+
+.section-sub {
+  margin: 4px 0 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.album-header {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: clamp(16px, 3vw, 32px);
+  padding: clamp(16px, 2.5vw, 32px);
+  margin-bottom: 24px;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 6px);
+  background: linear-gradient(135deg, var(--panel-hover), var(--panel));
+  box-shadow: var(--shadow);
+}
+
+.album-header img {
+  width: clamp(110px, 18vw, 200px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.album-header h1 {
+  margin-bottom: 6px;
+}
+
+.album-header p {
+  margin-bottom: 0;
+  color: var(--text-muted);
+}

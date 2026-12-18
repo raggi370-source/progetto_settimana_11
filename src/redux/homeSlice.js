@@ -36,7 +36,7 @@ export const fetchHome = createAsyncThunk(
           id: cat.id,
           title: cat.title,
           term,
-          songs: json.data.slice(0, 8),
+          songs: json.data.slice(0, 6),
         }
       })
     )
